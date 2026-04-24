@@ -1,0 +1,2192 @@
+ERROR - 2026-03-01 03:11:15 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in C:\xampp\htdocs\pusta\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\pusta\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\xampp\htdocs\pusta\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\pusta\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\pusta\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\pusta\system\Model.php(254): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\pusta\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\pusta\app\Controllers\Admin.php(11): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\pusta\system\CodeIgniter.php(951): App\Controllers\Admin->index()
+#8 C:\xampp\htdocs\pusta\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#9 C:\xampp\htdocs\pusta\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\pusta\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\pusta\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\pusta\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\xampp\htdocs\pusta\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in C:\xampp\htdocs\pusta\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\pusta\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\pusta\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\pusta\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\pusta\system\Model.php(254): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\pusta\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\pusta\app\Controllers\Admin.php(11): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\pusta\system\CodeIgniter.php(951): App\Controllers\Admin->index()
+#7 C:\xampp\htdocs\pusta\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#8 C:\xampp\htdocs\pusta\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\pusta\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\pusta\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\pusta\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp\htdocs\pusta\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+CRITICAL - 2026-03-01 03:11:15 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: GET, Route: admin]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `buku`', [], false)
+ 3 SYSTEMPATH\Model.php(254): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Admin.php(11): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 03:12:48 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/dashboard.php"
+[Method: GET, Route: admin]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/dashboard.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/dashboard', [], true)
+ 3 APPPATH\Controllers\Admin.php(12): view('admin/dashboard', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 03:12:49 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/dashboard.php"
+[Method: GET, Route: admin]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/dashboard.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/dashboard', [], true)
+ 3 APPPATH\Controllers\Admin.php(12): view('admin/dashboard', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+ERROR - 2026-03-01 03:20:34 --> Cannot add or update a child row: a foreign key constraint fails (`pusta`.`buku`, CONSTRAINT `buku_ibfk_1` FOREIGN KEY (`kategori_id`) REFERENCES `kategori` (`id`) ON DELETE CASCADE)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `buku` (`judul`, `penulis`, `penerbit`, `tahun`, `kategori_id`, `stok`) VALUES (\'bumi\', \'there liye\', \'there liye\', \'2018\', 1, \'5\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `buku` (`judul`, `penulis`, `penerbit`, `tahun`, `kategori_id`, `stok`) VALUES (\'bumi\', \'there liye\', \'there liye\', \'2018\', 1, \'5\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `buku` (`judul`, `penulis`, `penerbit`, `tahun`, `kategori_id`, `stok`) VALUES (\'bumi\', \'there liye\', \'there liye\', \'2018\', 1, \'5\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `buku` (`judul`, `penulis`, `penerbit`, `tahun`, `kategori_id`, `stok`) VALUES (:judul:, :penulis:, :penerbit:, :tahun:, :kategori_id:, :stok:)', [...], false)
+ 5 SYSTEMPATH\Model.php(356): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(898): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(665): CodeIgniter\BaseModel->insert([...], false)
+ 8 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 9 APPPATH\Controllers\Admin.php(23): CodeIgniter\BaseModel->save([...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->simpan()
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 03:20:34 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`pusta`.`buku`, CONSTRAINT `buku_ibfk_1` FOREIGN KEY (`kategori_id`) REFERENCES `kategori` (`id`) ON DELETE CASCADE)
+[Method: POST, Route: admin/simpan]
+in SYSTEMPATH\Database\BaseConnection.php on line 724.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `buku` (`judul`, `penulis`, `penerbit`, `tahun`, `kategori_id`, `stok`) VALUES (:judul:, :penulis:, :penerbit:, :tahun:, :kategori_id:, :stok:)', [...], false)
+ 2 SYSTEMPATH\Model.php(356): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(898): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(665): CodeIgniter\BaseModel->insert([...], false)
+ 5 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 6 APPPATH\Controllers\Admin.php(23): CodeIgniter\BaseModel->save([...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->simpan()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 03:20:34 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`pusta`.`buku`, CONSTRAINT `buku_ibfk_1` FOREIGN KEY (`kategori_id`) REFERENCES `kategori` (`id`) ON DELETE CASCADE)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `buku` (`judul`, `penulis`, `penerbit`, `tahun`, `kategori_id`, `stok`) VALUES (\'bumi\', \'there liye\', \'there liye\', \'2018\', 1, \'5\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `buku` (`judul`, `penulis`, `penerbit`, `tahun`, `kategori_id`, `stok`) VALUES (\'bumi\', \'there liye\', \'there liye\', \'2018\', 1, \'5\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `buku` (`judul`, `penulis`, `penerbit`, `tahun`, `kategori_id`, `stok`) VALUES (:judul:, :penulis:, :penerbit:, :tahun:, :kategori_id:, :stok:)', [...], false)
+ 4 SYSTEMPATH\Model.php(356): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(898): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(665): CodeIgniter\BaseModel->insert([...], false)
+ 7 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 8 APPPATH\Controllers\Admin.php(23): CodeIgniter\BaseModel->save([...])
+ 9 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->simpan()
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+11 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 03:20:34 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`pusta`.`buku`, CONSTRAINT `buku_ibfk_1` FOREIGN KEY (`kategori_id`) REFERENCES `kategori` (`id`) ON DELETE CASCADE)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `buku` (`judul`, `penulis`, `penerbit`, `tahun`, `kategori_id`, `stok`) VALUES (\'bumi\', \'there liye\', \'there liye\', \'2018\', 1, \'5\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `buku` (`judul`, `penulis`, `penerbit`, `tahun`, `kategori_id`, `stok`) VALUES (\'bumi\', \'there liye\', \'there liye\', \'2018\', 1, \'5\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `buku` (`judul`, `penulis`, `penerbit`, `tahun`, `kategori_id`, `stok`) VALUES (\'bumi\', \'there liye\', \'there liye\', \'2018\', 1, \'5\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `buku` (`judul`, `penulis`, `penerbit`, `tahun`, `kategori_id`, `stok`) VALUES (:judul:, :penulis:, :penerbit:, :tahun:, :kategori_id:, :stok:)', [...], false)
+ 5 SYSTEMPATH\Model.php(356): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(898): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(665): CodeIgniter\BaseModel->insert([...], false)
+ 8 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 9 APPPATH\Controllers\Admin.php(23): CodeIgniter\BaseModel->save([...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->simpan()
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:01:14 --> Error: Class "App\Models\AnggotaModel" not found
+[Method: GET, Route: admin]
+in APPPATH\Controllers\Admin.php on line 21.
+ 1 SYSTEMPATH\CodeIgniter.php(921): App\Controllers\Admin->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:02:00 --> Error: Class "App\Models\AnggotaModel" not found
+[Method: GET, Route: admin]
+in APPPATH\Controllers\Admin.php on line 21.
+ 1 SYSTEMPATH\CodeIgniter.php(921): App\Controllers\Admin->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:02:01 --> Error: Class "App\Models\AnggotaModel" not found
+[Method: GET, Route: admin]
+in APPPATH\Controllers\Admin.php on line 21.
+ 1 SYSTEMPATH\CodeIgniter.php(921): App\Controllers\Admin->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:02:31 --> Error: Class "App\Models\AnggotaModel" not found
+[Method: GET, Route: admin]
+in APPPATH\Controllers\Admin.php on line 21.
+ 1 SYSTEMPATH\CodeIgniter.php(921): App\Controllers\Admin->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:02:32 --> Error: Class "App\Models\AnggotaModel" not found
+[Method: GET, Route: admin]
+in APPPATH\Controllers\Admin.php on line 21.
+ 1 SYSTEMPATH\CodeIgniter.php(921): App\Controllers\Admin->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:02:32 --> Error: Class "App\Models\AnggotaModel" not found
+[Method: GET, Route: admin]
+in APPPATH\Controllers\Admin.php on line 21.
+ 1 SYSTEMPATH\CodeIgniter.php(921): App\Controllers\Admin->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:33:19 --> Error: Class "App\Models\AnggotaModel" not found
+[Method: GET, Route: admin]
+in APPPATH\Controllers\Admin.php on line 21.
+ 1 SYSTEMPATH\CodeIgniter.php(921): App\Controllers\Admin->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+ERROR - 2026-03-01 05:34:03 --> Unknown column 'b.stok_total' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:34:03 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'b.stok_total' in 'field list'
+[Method: GET, Route: admin]
+in SYSTEMPATH\Database\BaseConnection.php on line 724.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 2 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:34:03 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'b.stok_total' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 4 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:34:03 --> [Caused by] mysqli_sql_exception: Unknown column 'b.stok_total' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+ERROR - 2026-03-01 05:34:10 --> Unknown column 'b.stok_total' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:34:10 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'b.stok_total' in 'field list'
+[Method: GET, Route: admin]
+in SYSTEMPATH\Database\BaseConnection.php on line 724.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 2 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:34:10 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'b.stok_total' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 4 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:34:10 --> [Caused by] mysqli_sql_exception: Unknown column 'b.stok_total' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+ERROR - 2026-03-01 05:34:11 --> Unknown column 'b.stok_total' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:34:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'b.stok_total' in 'field list'
+[Method: GET, Route: admin]
+in SYSTEMPATH\Database\BaseConnection.php on line 724.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 2 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:34:11 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'b.stok_total' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 4 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:34:11 --> [Caused by] mysqli_sql_exception: Unknown column 'b.stok_total' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+ERROR - 2026-03-01 05:36:08 --> Unknown column 'b.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:36:08 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'b.created_at' in 'order clause'
+[Method: GET, Route: admin]
+in SYSTEMPATH\Database\BaseConnection.php on line 724.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 2 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:36:08 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'b.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 4 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:36:08 --> [Caused by] mysqli_sql_exception: Unknown column 'b.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+ERROR - 2026-03-01 05:36:10 --> Unknown column 'b.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:36:10 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'b.created_at' in 'order clause'
+[Method: GET, Route: admin]
+in SYSTEMPATH\Database\BaseConnection.php on line 724.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 2 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:36:10 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'b.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 4 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:36:10 --> [Caused by] mysqli_sql_exception: Unknown column 'b.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+ERROR - 2026-03-01 05:36:30 --> Unknown column 'b.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:36:30 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'b.created_at' in 'order clause'
+[Method: GET, Route: admin]
+in SYSTEMPATH\Database\BaseConnection.php on line 724.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 2 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:36:30 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'b.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 4 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:36:30 --> [Caused by] mysqli_sql_exception: Unknown column 'b.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+ERROR - 2026-03-01 05:36:31 --> Unknown column 'b.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:36:31 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'b.created_at' in 'order clause'
+[Method: GET, Route: admin]
+in SYSTEMPATH\Database\BaseConnection.php on line 724.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 2 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:36:31 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'b.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 4 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:36:31 --> [Caused by] mysqli_sql_exception: Unknown column 'b.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+ERROR - 2026-03-01 05:36:32 --> Unknown column 'b.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:36:32 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'b.created_at' in 'order clause'
+[Method: GET, Route: admin]
+in SYSTEMPATH\Database\BaseConnection.php on line 724.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 2 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:36:32 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'b.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 4 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:36:32 --> [Caused by] mysqli_sql_exception: Unknown column 'b.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+ERROR - 2026-03-01 05:36:32 --> Unknown column 'b.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:36:32 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'b.created_at' in 'order clause'
+[Method: GET, Route: admin]
+in SYSTEMPATH\Database\BaseConnection.php on line 724.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 2 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:36:32 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'b.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 4 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:36:32 --> [Caused by] mysqli_sql_exception: Unknown column 'b.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `b`.*, `k`.`nama_kategori`, (b.stok_total - b.stok_tersedia) as sedang_dipinjam
+FROM `buku` `b`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `b`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\BukuModel.php(28): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(30): App\Models\BukuModel->getBukuDenganKategori()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+ERROR - 2026-03-01 05:45:03 --> Table 'pusta.anggota' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 5 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:45:03 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'pusta.anggota' doesn't exist
+[Method: GET, Route: admin]
+in SYSTEMPATH\Database\BaseConnection.php on line 724.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 2 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:45:03 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'pusta.anggota' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 4 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:45:03 --> [Caused by] mysqli_sql_exception: Table 'pusta.anggota' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 5 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+ERROR - 2026-03-01 05:45:07 --> Table 'pusta.anggota' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 5 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:45:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'pusta.anggota' doesn't exist
+[Method: GET, Route: admin]
+in SYSTEMPATH\Database\BaseConnection.php on line 724.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 2 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:45:07 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'pusta.anggota' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 4 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:45:07 --> [Caused by] mysqli_sql_exception: Table 'pusta.anggota' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 5 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+ERROR - 2026-03-01 05:46:09 --> Unknown column 'p.tgl_kembali_rencana' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 5 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:46:09 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.tgl_kembali_rencana' in 'field list'
+[Method: GET, Route: admin]
+in SYSTEMPATH\Database\BaseConnection.php on line 724.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 2 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:46:09 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.tgl_kembali_rencana' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 4 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:46:09 --> [Caused by] mysqli_sql_exception: Unknown column 'p.tgl_kembali_rencana' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 5 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+ERROR - 2026-03-01 05:46:11 --> Unknown column 'p.tgl_kembali_rencana' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 5 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:46:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.tgl_kembali_rencana' in 'field list'
+[Method: GET, Route: admin]
+in SYSTEMPATH\Database\BaseConnection.php on line 724.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 2 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:46:11 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.tgl_kembali_rencana' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 4 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:46:11 --> [Caused by] mysqli_sql_exception: Unknown column 'p.tgl_kembali_rencana' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 5 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+ERROR - 2026-03-01 05:52:19 --> Unknown column 'p.tgl_kembali_rencana' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 5 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:52:19 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.tgl_kembali_rencana' in 'field list'
+[Method: GET, Route: admin]
+in SYSTEMPATH\Database\BaseConnection.php on line 724.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 2 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:52:19 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.tgl_kembali_rencana' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 4 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:52:19 --> [Caused by] mysqli_sql_exception: Unknown column 'p.tgl_kembali_rencana' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 5 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+ERROR - 2026-03-01 05:52:25 --> Unknown column 'p.tgl_kembali_rencana' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 5 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:52:25 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.tgl_kembali_rencana' in 'field list'
+[Method: GET, Route: admin]
+in SYSTEMPATH\Database\BaseConnection.php on line 724.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 2 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:52:25 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.tgl_kembali_rencana' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 4 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:52:25 --> [Caused by] mysqli_sql_exception: Unknown column 'p.tgl_kembali_rencana' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = \'dipinjam\'
+ORDER BY `p`.`tgl_kembali_rencana` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `b`.`judul` as `judul_buku`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+WHERE `p`.`status` = :p.status:
+ORDER BY `p`.`tgl_kembali_rencana` ASC', [...], false)
+ 5 APPPATH\Models\Peminjamanmodel.php(45): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(31): App\Models\PeminjamanModel->getPeminjamanAktif()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 05:57:07 --> ErrorException: include(_layout_top.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin]
+in APPPATH\Views\admin\dashboard.php on line 1.
+ 1 APPPATH\Views\admin\dashboard.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(_layout_top.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\pusta\\app\\Views\\admin\\dashboard.php', 1)
+ 2 APPPATH\Views\admin\dashboard.php(1): include()
+ 3 SYSTEMPATH\View\View.php(238): include('C:\\xampp\\htdocs\\pusta\\app\\Views\\admin\\dashboard.php')
+ 4 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/dashboard', [], true)
+ 6 APPPATH\Controllers\Admin.php(42): view('admin/dashboard', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 06:04:42 --> ErrorException: include(_layout_top.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin]
+in APPPATH\Views\admin\dashboard.php on line 1.
+ 1 APPPATH\Views\admin\dashboard.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(_layout_top.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\pusta\\app\\Views\\admin\\dashboard.php', 1)
+ 2 APPPATH\Views\admin\dashboard.php(1): include()
+ 3 SYSTEMPATH\View\View.php(238): include('C:\\xampp\\htdocs\\pusta\\app\\Views\\admin\\dashboard.php')
+ 4 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/dashboard', [], true)
+ 6 APPPATH\Controllers\Admin.php(42): view('admin/dashboard', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 06:04:44 --> ErrorException: include(_layout_top.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin]
+in APPPATH\Views\admin\dashboard.php on line 1.
+ 1 APPPATH\Views\admin\dashboard.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(_layout_top.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\pusta\\app\\Views\\admin\\dashboard.php', 1)
+ 2 APPPATH\Views\admin\dashboard.php(1): include()
+ 3 SYSTEMPATH\View\View.php(238): include('C:\\xampp\\htdocs\\pusta\\app\\Views\\admin\\dashboard.php')
+ 4 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/dashboard', [], true)
+ 6 APPPATH\Controllers\Admin.php(42): view('admin/dashboard', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 06:04:44 --> ErrorException: include(_layout_top.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin]
+in APPPATH\Views\admin\dashboard.php on line 1.
+ 1 APPPATH\Views\admin\dashboard.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(_layout_top.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\pusta\\app\\Views\\admin\\dashboard.php', 1)
+ 2 APPPATH\Views\admin\dashboard.php(1): include()
+ 3 SYSTEMPATH\View\View.php(238): include('C:\\xampp\\htdocs\\pusta\\app\\Views\\admin\\dashboard.php')
+ 4 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/dashboard', [], true)
+ 6 APPPATH\Controllers\Admin.php(42): view('admin/dashboard', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 06:04:46 --> ErrorException: include(_layout_top.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin]
+in APPPATH\Views\admin\dashboard.php on line 1.
+ 1 APPPATH\Views\admin\dashboard.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(_layout_top.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\pusta\\app\\Views\\admin\\dashboard.php', 1)
+ 2 APPPATH\Views\admin\dashboard.php(1): include()
+ 3 SYSTEMPATH\View\View.php(238): include('C:\\xampp\\htdocs\\pusta\\app\\Views\\admin\\dashboard.php')
+ 4 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/dashboard', [], true)
+ 6 APPPATH\Controllers\Admin.php(42): view('admin/dashboard', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 06:04:48 --> ErrorException: include(_layout_top.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin]
+in APPPATH\Views\admin\dashboard.php on line 1.
+ 1 APPPATH\Views\admin\dashboard.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(_layout_top.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\pusta\\app\\Views\\admin\\dashboard.php', 1)
+ 2 APPPATH\Views\admin\dashboard.php(1): include()
+ 3 SYSTEMPATH\View\View.php(238): include('C:\\xampp\\htdocs\\pusta\\app\\Views\\admin\\dashboard.php')
+ 4 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/dashboard', [], true)
+ 6 APPPATH\Controllers\Admin.php(42): view('admin/dashboard', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 06:05:07 --> ErrorException: include(C:\xampp\htdocs\pusta\app\Views/admin/_layout_top.php): Failed to open stream: No such file or directory
+[Method: GET, Route: admin]
+in APPPATH\Views\admin\dashboard.php on line 1.
+ 1 APPPATH\Views\admin\dashboard.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\pusta\\app\\Views/admin/_layout_top.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\pusta\\app\\Views\\admin\\dashboard.php', 1)
+ 2 APPPATH\Views\admin\dashboard.php(1): include()
+ 3 SYSTEMPATH\View\View.php(238): include('C:\\xampp\\htdocs\\pusta\\app\\Views\\admin\\dashboard.php')
+ 4 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/dashboard', [], true)
+ 6 APPPATH\Controllers\Admin.php(42): view('admin/dashboard', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+DEBUG - 2026-03-01 06:06:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-01 11:59:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-01 12:01:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-01 12:01:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-01 12:01:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-01 12:01:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-01 12:02:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-03-01 12:02:06 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/buku_form.php"
+[Method: GET, Route: admin/buku/tambah]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/buku_form.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/buku_form', [], true)
+ 3 APPPATH\Controllers\Admin.php(51): view('admin/buku_form', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->tambahBuku()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+ERROR - 2026-03-01 12:02:11 --> Unknown column 'p.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\Peminjamanmodel.php(33): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(168): App\Models\PeminjamanModel->getPeminjamanLengkap()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->peminjaman()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 12:02:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.created_at' in 'order clause'
+[Method: GET, Route: admin/peminjaman]
+in SYSTEMPATH\Database\BaseConnection.php on line 724.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC', [], false)
+ 2 APPPATH\Models\Peminjamanmodel.php(33): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin.php(168): App\Models\PeminjamanModel->getPeminjamanLengkap()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->peminjaman()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 12:02:11 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC', [], false)
+ 4 APPPATH\Models\Peminjamanmodel.php(33): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin.php(168): App\Models\PeminjamanModel->getPeminjamanLengkap()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->peminjaman()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 12:02:11 --> [Caused by] mysqli_sql_exception: Unknown column 'p.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\Peminjamanmodel.php(33): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(168): App\Models\PeminjamanModel->getPeminjamanLengkap()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->peminjaman()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+DEBUG - 2026-03-01 12:02:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-03-01 12:02:21 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/anggota_form.php"
+[Method: GET, Route: admin/anggota/tambah]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/anggota_form.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/anggota_form', [], true)
+ 3 APPPATH\Controllers\Admin.php(118): view('admin/anggota_form')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->tambahAnggota()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 12:02:24 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/buku_form.php"
+[Method: GET, Route: admin/buku/tambah]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/buku_form.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/buku_form', [], true)
+ 3 APPPATH\Controllers\Admin.php(51): view('admin/buku_form', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->tambahBuku()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+ERROR - 2026-03-01 12:04:00 --> Unknown column 'p.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\Peminjamanmodel.php(33): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(168): App\Models\PeminjamanModel->getPeminjamanLengkap()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->peminjaman()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 12:04:00 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.created_at' in 'order clause'
+[Method: GET, Route: admin/peminjaman]
+in SYSTEMPATH\Database\BaseConnection.php on line 724.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC', [], false)
+ 2 APPPATH\Models\Peminjamanmodel.php(33): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin.php(168): App\Models\PeminjamanModel->getPeminjamanLengkap()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->peminjaman()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 12:04:00 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC', [], false)
+ 4 APPPATH\Models\Peminjamanmodel.php(33): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin.php(168): App\Models\PeminjamanModel->getPeminjamanLengkap()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->peminjaman()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+CRITICAL - 2026-03-01 12:04:00 --> [Caused by] mysqli_sql_exception: Unknown column 'p.created_at' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `p`.*, `a`.`nama` as `nama_anggota`, `a`.`no_identitas`, `a`.`jenis_identitas`, `a`.`no_hp`, `b`.`judul` as `judul_buku`, `b`.`penulis`, `k`.`nama_kategori`, DATEDIFF(p.tgl_kembali_rencana, CURDATE()) as sisa_hari
+FROM `peminjaman` `p`
+JOIN `anggota` `a` ON `a`.`id` = `p`.`anggota_id`
+JOIN `buku` `b` ON `b`.`id` = `p`.`buku_id`
+LEFT JOIN `kategori` `k` ON `k`.`id` = `b`.`kategori_id`
+ORDER BY `p`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\Peminjamanmodel.php(33): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(168): App\Models\PeminjamanModel->getPeminjamanLengkap()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->peminjaman()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+DEBUG - 2026-03-01 12:05:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-03-01 12:05:36 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/peminjaman_form.php"
+[Method: GET, Route: admin/peminjaman/form]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/peminjaman_form.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/peminjaman_form', [], true)
+ 3 APPPATH\Controllers\Admin.php(176): view('admin/peminjaman_form', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->formPinjam()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+DEBUG - 2026-03-01 12:10:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-01 12:10:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-01 12:10:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-03-01 12:10:35 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/anggota_form.php"
+[Method: GET, Route: admin/anggota/tambah]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/anggota_form.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('admin/anggota_form', [], true)
+ 3 APPPATH\Controllers\Admin.php(118): view('admin/anggota_form')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->tambahAnggota()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\pusta\\public\\index.php')
+DEBUG - 2026-03-01 12:11:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-01 12:11:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-01 12:14:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-01 12:14:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-01 12:22:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-01 12:22:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-01 12:23:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-01 12:23:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-01 12:23:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-01 17:52:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-01 17:52:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-01 17:52:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-01 17:52:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-01 17:53:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
